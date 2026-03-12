@@ -1,0 +1,14 @@
+{
+    "feature_columns": [
+        "age",
+        "gender",
+        "serum creatinine",
+        "acr",
+        "urine_microalbumin",
+        "total_cholesterol",
+        "urine_creatinine"
+    ],
+    "train_date": "2026-03-06",
+    "accuracy": 0.9049999713897705,
+    "num_classes": 5
+}
